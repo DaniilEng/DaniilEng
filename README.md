@@ -1,24 +1,8 @@
-![Daniil Belousov · Commissioning Engineer · Process Control and Automation](assets/header.png)
+![Daniil Belousov · Applied AI and Automation](assets/header.png)
 
-I’m a commissioning engineer specializing in industrial process control and automation (АСУ ТП). My current work focuses on gas analyzers and two types of industrial systems (БВП and БПП).
+I’m a commissioning engineer moving into **AI engineering**. I’m learning Python to build tools that help engineers review equipment requests and find reliable answers in technical manuals.
 
-I’m learning Python to build tools for engineering teams, starting with two everyday tasks — reviewing equipment requests and finding answers in technical manuals.
-
-## Field experience
-
-<img src="assets/plc.png" alt="PLC" width="84"> <img src="assets/scada.png" alt="SCADA" width="113"> <img src="assets/hmi.png" alt="HMI" width="85"> <img src="assets/linux.png" alt="Linux" width="94">
-
-- Supervised installation work on site and commissioned industrial control systems.
-- Troubleshot equipment and trained operators.
-- Worked on control cabinets for magnetic suspension systems.
-- Built and configured control cabinets from scratch, including wiring the low-current circuits.
-- Worked with analog and digital signals and configured process data displays on operator workstations.
-
-My work also includes configuring TREI controllers, programming PLCs and using Alpha.Platform SCADA. I build operator screens for OWEN and Weintek panels and work with Astra Linux.
-
-## What I’m learning
-
-**Python** for data validation · **APIs** for connecting services · **Local AI** for document search
+I’m especially interested in local language models and AI agents that know when to ask a person for clarification.
 
 ## Project notebook
 
@@ -33,3 +17,9 @@ Which number should go into the quote? I’d leave the quantity blank and flag t
 ### Offline manual search · Planned
 
 I want an engineer to be able to check every answer against a specific section of a manual, even without internet access. I’ll test a local model on 15 questions about five sample manuals. Five questions will have no documented answer, so I can check when the model should say it doesn’t know.
+
+## Industrial automation background
+
+<img src="assets/plc.png" alt="PLC" width="84"> <img src="assets/scada.png" alt="SCADA" width="113"> <img src="assets/hmi.png" alt="HMI" width="85"> <img src="assets/linux.png" alt="Linux" width="94">
+
+I commission industrial control systems and work with gas analyzers. My experience includes supervising on-site installation, building control cabinets, programming PLCs and configuring operator interfaces. I also work with Astra Linux.
