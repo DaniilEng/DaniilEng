@@ -1,25 +1,27 @@
-# Daniil Belousov
+![Daniil Belousov · Industrial Automation Engineer](assets/header.png)
 
-**Industrial automation engineer** · PLCs, SCADA, HMI and Linux
+I commission industrial control systems, troubleshoot equipment and train operators. I’m learning Python to build tools for engineering teams, starting with two everyday tasks — reviewing equipment requests and finding answers in technical manuals.
 
-I commission industrial control systems, troubleshoot equipment and train operators. Before I automate a task, I ask what the system should do when two inputs disagree.
+## Field experience
 
-I'm learning Python and exploring how AI can help engineering teams handle equipment requests and search technical manuals.
+<img src="assets/plc.png" alt="PLC" width="84"> <img src="assets/scada.png" alt="SCADA" width="113"> <img src="assets/hmi.png" alt="HMI" width="85"> <img src="assets/linux.png" alt="Linux" width="94">
 
-## First project · Equipment request review
+I’ve configured TREI controllers, worked with Alpha.Platform SCADA and built operator screens for OWEN and Weintek panels. I also work with Astra Linux.
 
-One of my first test cases is a fictional request with two conflicting quantities.
+## What I’m learning
 
-> We need 5 BP-24 power supplies. The specification lists 8. We'll confirm the quantity later.
+**Python** for data validation · **APIs** for connecting services · **Local AI** for document search
 
-| Field | Expected result |
-| --- | --- |
-| Model | BP-24 |
-| Quantity | Unconfirmed |
-| Next step | Ask the customer to confirm the quantity before quoting. |
+## Project notebook
 
-I plan to compare Python rules with a language model on 30 unseen requests. The most important error to catch is a confident answer when the customer left something unresolved.
+### Equipment request review · Test design
 
-## Next experiment · Offline manual search
+> “We need 5 BP-24 power supplies. The specification lists 8. We’ll confirm the quantity later.”
 
-Can a local model answer questions about equipment and point to the exact section of a manual? I'll test it on five sample manuals, including questions the documents can't answer.
+Which number should go into the quote? I’d leave the quantity blank and flag the conflict for review. My first experiment will compare Python rules with a language model on 30 unseen requests, tracking how often each method misses an ambiguity.
+
+[Explore five sample requests and expected decisions →](request-cases.md)
+
+### Offline manual search · Planned
+
+I want an engineer to be able to check every answer against a specific section of a manual, even without internet access. I’ll test a local model on 15 questions about five sample manuals. Five questions will have no documented answer, so I can check when the model should say it doesn’t know.
