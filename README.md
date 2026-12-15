@@ -1,12 +1,17 @@
-![Daniil Belousov · Industrial Automation Engineer](assets/header.png)
+![Daniil Belousov · Commissioning Engineer · Process Control and Automation](assets/header.png)
 
-I commission industrial control systems, troubleshoot equipment and train operators. I’m learning Python to build tools for engineering teams, starting with two everyday tasks — reviewing equipment requests and finding answers in technical manuals.
+I’m a commissioning engineer specializing in industrial process control and automation (АСУ ТП). I commission control systems, troubleshoot equipment and train operators.
+
+I’m learning Python to build tools for engineering teams, starting with two everyday tasks — reviewing equipment requests and finding answers in technical manuals.
 
 ## Field experience
 
 <img src="assets/plc.png" alt="PLC" width="84"> <img src="assets/scada.png" alt="SCADA" width="113"> <img src="assets/hmi.png" alt="HMI" width="85"> <img src="assets/linux.png" alt="Linux" width="94">
 
-I’ve built and configured industrial control cabinets from scratch, including wiring the low-current circuits. I’ve worked with analog and digital signals and configured process data displays on operator workstations.
+- Supervised installation work on site and commissioned industrial control systems.
+- Worked on control cabinets for magnetic suspension systems.
+- Built and configured control cabinets from scratch, including wiring the low-current circuits.
+- Worked with analog and digital signals and configured process data displays on operator workstations.
 
 My work also includes configuring TREI controllers, programming PLCs and using Alpha.Platform SCADA. I build operator screens for OWEN and Weintek panels and work with Astra Linux.
 
