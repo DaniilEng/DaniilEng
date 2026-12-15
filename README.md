@@ -6,7 +6,7 @@ I commission industrial control systems, troubleshoot equipment and train operat
 
 <img src="assets/plc.png" alt="PLC" width="84"> <img src="assets/scada.png" alt="SCADA" width="113"> <img src="assets/hmi.png" alt="HMI" width="85"> <img src="assets/linux.png" alt="Linux" width="94">
 
-My work includes configuring TREI controllers, programming PLCs and using Alpha.Platform SCADA. I also build operator screens for OWEN and Weintek panels and work with Astra Linux.
+I’ve wired low-current circuits inside industrial control cabinets. My work also includes configuring TREI controllers, programming PLCs and using Alpha.Platform SCADA. I build operator screens for OWEN and Weintek panels and work with Astra Linux.
 
 ## What I’m learning
 
